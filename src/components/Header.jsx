@@ -71,7 +71,7 @@ export function Header() {
         offset={50}
         duration={1000}
         aria-label="Ir a Sobre mí"
-        className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 cursor-pointer text-[var(--c-text-40)] hover:text-[var(--c-text-80)] transition-colors animate-bounce"
+        className="absolute bottom-6 inset-x-0 mx-auto w-fit z-10 cursor-pointer text-[var(--c-text-40)] hover:text-[var(--c-text-80)] transition-colors animate-bounce"
       >
         <HiChevronDown className="text-3xl" />
       </Link>
