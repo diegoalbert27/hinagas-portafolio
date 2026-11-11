@@ -24,12 +24,7 @@ const projects = [
       {
         label: "Qué construí",
         text: "Una app móvil que unifica saldos de wallets Ethereum y Binance y permite repartirlos en «sobres» (fondo de emergencia, viajes) con un porcentaje por fuente de fondos. Backend en Supabase con Row Level Security, funciones Edge para sincronizar saldos y webhooks de Alchemy para actualizaciones casi en tiempo real. Credenciales del exchange cifradas con AES-256-GCM.",
-      },
-      {
-        label: "Decisión de diseño",
-        highlight: true,
-        text: "Los saldos de cada sobre se calculan con vistas de base de datos en lugar de guardarse, para que todos los clientes obtengan los mismos números. Las vistas usan security_invoker, así que Row Level Security sigue aplicando y los datos derivados no se filtran entre usuarios.",
-      },
+      }
     ],
     stack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "Alchemy"],
     links: [

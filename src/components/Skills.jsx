@@ -73,12 +73,6 @@ const categories = [
     icons: [SiGrafana, null, null],
   },
   {
-    title: "Dominio",
-    icon: HiOutlineGlobeAlt,
-    skills: ["Pagos", "Préstamos digitales", "Riesgo crediticio", "Wallets", "Crypto-fiat"],
-    icons: [null, null, null, null, null],
-  },
-  {
     title: "Herramientas",
     icon: HiOutlineWrenchScrewdriver,
     skills: ["Git", "GitHub", "Postman", "HubSpot CRM"],
